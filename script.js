@@ -49,7 +49,7 @@ const translations = {
     dynamoDesc:"Índices secundários locais e globais (LSI / GSI).",cloudwatchDesc:"Monitoramento, logs e auditoria.",ssmDesc:"Gerenciamento centralizado de parâmetros.",s3Desc:"Fundamentos, recursos avançados e logs de bucket.",stsDesc:"Security Token Service e credenciais temporárias.",beanstalkDesc:"Implantação e gerenciamento de aplicações.",
     skillsLabel:"STACK & COMPETÊNCIAS",skillsTitle:"Ferramentas para <em>construir soluções</em>",educationLabel:"FORMAÇÃO & DESENVOLVIMENTO",
     educationTitle:"Aprendizado <em>contínuo</em>",educationIntro:"Formação multidisciplinar conectando tecnologia, dados e visão de negócios.",
-    degreeData:"Pós-graduação em Ciência de Dados",degreeDataSub:"XPE Educação",degreeSoftware:"Especialização em Engenharia de Software",degreeSoftwareSub:"Formação em desenvolvimento e arquitetura de software",degreeAccounting:"Ciências Contábeis",awsTraining:"AWS Cloud Training & Labs",
+    degreeData:"Pós-graduação em Ciência de Dados",degreeDataSub:"Unicesumar",degreeSoftware:"Especialização em Engenharia de Software",degreeSoftwareSub:"Formação em desenvolvimento e arquitetura de software",degreeAccounting:"Ciências Contábeis",awsTraining:"AWS Cloud Training & Labs",
     contactLabel:"VAMOS CONVERSAR",contactTitle:"Vamos transformar<br><em>dados em possibilidades?</em>",contactDesc:"Estou aberto a oportunidades e conexões nas áreas de Dados, Analytics, BI e Cloud.",
     footerText:"Desenvolvido com HTML, CSS & JavaScript.",backTop:"VOLTAR AO TOPO ↑"
   }
