@@ -39,7 +39,7 @@ const translations = {
     dataLabel:"DATA ANALYTICS & DATA SCIENCE",dataTitle:"Projetos em <em>Dados</em>",dataIntro:"Análises, experimentos e projetos de engenharia orientados a problemas de negócio.",
     filterAll:"Todos",statusPortfolio:"PORTFÓLIO",statusBuilding:"PORTFÓLIO",statusSoon:"EM BREVE",projectDetails:"Projeto em portfólio",
     carTitle:"Análise de Vendas de Carros",carDesc:"Análise exploratória de dados de vendas e consumidores do setor automotivo, buscando compreender padrões e comportamento de compra.",
-    olistDesc:"Projeto com dados públicos de e-commerce: pipeline ETL com Python e Pandas, armazenamento em AWS S3, modelagem dimensional e Data Warehouse em PostgreSQL Serverless. Camada analítica em sql",
+    olistDesc:"Projeto com dados públicos de e-commerce: pipeline ETL com Python e Pandas, armazenamento em AWS S3, modelagem dimensional e Data Warehouse em PostgreSQL Servless e Dashboard",
     commodityTitle:"Previsão de Preços de Commodities",commodityDesc:"Projeto planejado de análise e previsão com séries históricas de commodities, mercados internacionais, ações e Forex.",
     studentTitle:"Previsão de Notas de Alunos",studentDesc:"Estudo planejado para explorar fatores associados ao desempenho acadêmico e avaliar modelos preditivos.",
     churnDesc:"Projeto planejado de análise de comportamento e identificação de clientes com risco de cancelamento.",
